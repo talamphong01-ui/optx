@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab Environment - Pentest</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <div id="app">
+        </div>
+    
+    <script>
+        console.log("Lab Environment: Ready for Pentesting");
+        // Kiểm tra endpoint API thực tế
+        fetch('/api/v1/data')
+            .then(res => res.json())
+            .catch(err => console.error("Endpoint not found in Lab"));
+    </script>
+</body>
+</html>
